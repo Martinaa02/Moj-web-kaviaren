@@ -1013,6 +1013,14 @@ h2 {
   font-size: clamp(37px, 5vw, 54px);
 }
 
+.footer-intro {
+  max-width: 560px;
+  margin: 0 auto 18px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
 .footer-email {
   display: inline-flex;
   align-items: center;
@@ -1041,6 +1049,23 @@ h2 {
   margin: 0;
   color: var(--muted);
   font-size: 10px;
+}
+
+.footer-heart {
+  width: 14px;
+  height: 14px;
+  margin-left: 4px;
+  fill: none;
+  stroke: var(--caramel);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  vertical-align: -3px;
+}
+
+.footer-message {
+  display: inline-flex;
+  align-items: center;
 }
 
 .footer-brand {
@@ -1350,6 +1375,11 @@ h2 {
     font-size: clamp(36px, 10vw, 47px);
   }
 
+  .footer-intro {
+    max-width: 430px;
+    font-size: 12px;
+  }
+
   .section-icon {
     width: 30px;
     height: 30px;
@@ -1371,6 +1401,17 @@ h2 {
     justify-content: space-between;
     padding-block: 17px;
     row-gap: 13px;
+  }
+
+  .footer-bottom > p:not(.footer-message) {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer-message {
+    width: 100%;
+    justify-content: center;
+    order: 2;
   }
 
   .footer-bottom p {
