@@ -120,16 +120,43 @@ button:focus-visible {
 }
 
 .hero {
-  display: grid;
+  position: relative;
+  isolation: isolate;
   min-height: 620px;
+  padding-block: 74px 90px;
+  background:
+    linear-gradient(90deg, rgb(247 240 228 / 96%) 0%, rgb(247 240 228 / 82%) 48%, rgb(247 240 228 / 25%) 78%, rgb(247 240 228 / 8%) 100%),
+    url("img/hero.jpg") center / cover no-repeat;
+}
+
+.hero-inner {
+  display: grid;
   grid-template-columns: 1.02fr 0.98fr;
   align-items: center;
   gap: 55px;
-  padding-block: 74px 90px;
 }
 
 .hero-copy {
-  padding-block: 10px;
+  position: relative;
+  z-index: 2;
+  padding: 10px 0;
+  color: var(--ink);
+}
+
+.hero-copy h1,
+.hero-copy .intro-name strong,
+.hero-copy .text-link {
+  color: var(--ink);
+}
+
+.hero-copy h1 em {
+  color: var(--caramel);
+}
+
+.hero-copy .eyebrow,
+.hero-copy .intro-name,
+.hero-copy .hero-description {
+  color: var(--muted);
 }
 
 .eyebrow {
@@ -262,7 +289,7 @@ h2 em {
   width: min(390px, 90%);
   aspect-ratio: 1;
   border-radius: 47% 53% 55% 45% / 49% 44% 56% 51%;
-  background: #eedfc4;
+  background: rgb(238 223 196 / 68%);
   content: "";
   transform: rotate(-8deg);
 }
@@ -289,7 +316,7 @@ h2 em {
   display: block;
   width: min(355px, 78%);
   height: auto;
-  filter: drop-shadow(0 18px 28px rgb(56 37 30 / 10%));
+  filter: drop-shadow(0 18px 28px rgb(56 37 30 / 6%)) opacity(0.92);
 }
 
 .section-pad {
@@ -866,9 +893,12 @@ h2 {
 @media (max-width: 900px) {
   .hero {
     min-height: auto;
+    padding-block: 76px;
+  }
+
+  .hero-inner {
     grid-template-columns: 1fr 0.88fr;
     gap: 24px;
-    padding-block: 76px;
   }
 
   h1 {
@@ -981,9 +1011,12 @@ h2 {
   }
 
   .hero {
+    padding-block: 67px 57px;
+  }
+
+  .hero-inner {
     grid-template-columns: 1fr;
     gap: 21px;
-    padding-block: 67px 57px;
   }
 
   .hero-copy {
@@ -1019,6 +1052,10 @@ h2 {
     min-height: 46px;
     padding-inline: 17px;
     font-size: 11px;
+  }
+
+  .hero-copy {
+    padding: 0;
   }
 
   .hero-art {
