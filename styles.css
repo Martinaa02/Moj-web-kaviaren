@@ -339,6 +339,7 @@ h2 em {
 .section-heading .eyebrow,
 .about-copy .eyebrow {
   margin-bottom: 14px;
+  text-transform: uppercase;
 }
 
 h2 {
@@ -373,10 +374,12 @@ h2 {
 }
 
 .section-aside {
-  margin: 0 0 4px;
+  max-width: 680px;
+  margin: 16px 0 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.8;
+  text-align: left;
 }
 
 .project-grid {
@@ -408,6 +411,205 @@ h2 {
 .project-link:hover .project-art {
   transform: translateY(-5px);
   box-shadow: 0 14px 30px rgb(56 37 30 / 10%);
+}
+
+.project-art-cafe {
+  background:
+    radial-gradient(circle at 82% 18%, rgb(120 167 123 / 16%) 0 13%, transparent 13.5%),
+    linear-gradient(145deg, #eadcc4, #f7f0e4);
+}
+
+.cafe-preview {
+  position: relative;
+  display: flex;
+  width: 72%;
+  height: 78%;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 22px 20px;
+  border: 6px solid var(--ivory);
+  border-radius: 10px;
+  background: rgb(255 252 245 / 94%);
+  box-shadow: 0 14px 28px rgb(56 37 30 / 12%);
+  transform: rotate(-3deg);
+}
+
+.cafe-preview-brand {
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 18px;
+}
+
+.cafe-preview-nav {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 7px;
+}
+
+.cafe-preview-copy {
+  max-width: 155px;
+  margin-top: 26px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 15px;
+  line-height: 1.25;
+}
+
+.cafe-preview-paw {
+  position: absolute;
+  right: 17px;
+  bottom: 13px;
+  color: var(--caramel);
+  font-size: 24px;
+  transform: rotate(18deg);
+}
+
+.cafe-preview-cup {
+  position: absolute;
+  right: 10%;
+  bottom: 17%;
+  width: 52px;
+  height: 39px;
+  border: 5px solid var(--ivory);
+  border-radius: 4px 4px 14px 14px;
+  background: #9e6d4c;
+  box-shadow: 0 8px 16px rgb(56 37 30 / 15%);
+  transform: rotate(8deg);
+}
+
+.project-art-research {
+  background:
+    radial-gradient(circle at 20% 76%, rgb(120 167 123 / 13%) 0 12%, transparent 12.5%),
+    linear-gradient(135deg, #f3e8d3, #e8ddce);
+}
+
+.research-board {
+  position: relative;
+  width: 76%;
+  height: 78%;
+  padding: 21px;
+  border: 1px solid rgb(56 37 30 / 7%);
+  border-radius: 10px;
+  background: rgb(255 252 245 / 96%);
+  box-shadow: 0 14px 28px rgb(56 37 30 / 12%);
+  transform: rotate(2deg);
+}
+
+.research-kicker {
+  display: block;
+  color: var(--muted);
+  font-size: 7px;
+  letter-spacing: 0.12em;
+}
+
+.research-board strong {
+  display: block;
+  margin-top: 7px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 17px;
+}
+
+.research-tags {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  margin-top: 12px;
+}
+
+.research-tags span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--muted);
+  font-size: 8px;
+}
+
+.research-tags i {
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border: 1px solid var(--green);
+  border-radius: 2px;
+  background: var(--ivory);
+}
+
+.research-notebook {
+  position: absolute;
+  right: 18px;
+  bottom: 16px;
+  width: 38px;
+  height: 38px;
+  fill: none;
+  stroke: var(--green);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  opacity: 0.78;
+}
+
+.project-art-logistics {
+  background:
+    linear-gradient(145deg, rgb(120 167 123 / 10%), transparent 42%),
+    #eadfc9;
+}
+
+.logistics-study {
+  display: grid;
+  width: 86%;
+  height: 78%;
+  grid-template-columns: 38% 62%;
+  overflow: hidden;
+  border: 6px solid var(--ivory);
+  border-radius: 12px;
+  background: var(--ivory);
+  box-shadow: 0 14px 28px rgb(56 37 30 / 12%);
+  transform: rotate(-2deg);
+}
+
+.logistics-copy {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 12px;
+  background: #f7f0e4;
+}
+
+.logistics-copy > span {
+  color: var(--green);
+  font-size: 8px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.logistics-copy strong {
+  max-width: 105px;
+  margin-top: 10px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 13px;
+  line-height: 1.25;
+}
+
+.logistics-copy svg {
+  width: 38px;
+  margin-top: 14px;
+  transform: translateY(-5px);
+  fill: none;
+  stroke: var(--caramel);
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.logistics-study img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 8px;
+  background: var(--ivory);
 }
 
 .project-art-cafe {
@@ -724,19 +926,11 @@ h2 {
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 0.12em;
-}
-
-.project-arrow {
-  color: var(--caramel);
-  font-size: 17px;
-  transition: transform 180ms ease;
-}
-
-.project-link:hover .project-arrow {
-  transform: translate(3px, -3px);
+  text-transform: uppercase;
 }
 
 .project-card h3 {
+  min-height: 52px;
   margin: 5px 0 3px;
   font-size: 23px;
   font-weight: 500;
@@ -1120,6 +1314,7 @@ h2 {
   }
 
   .project-card h3 {
+    min-height: 0;
     font-size: 22px;
   }
 
