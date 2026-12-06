@@ -322,6 +322,29 @@ h2 {
   line-height: 1.13;
 }
 
+.section-icon {
+  display: inline-grid;
+  width: 34px;
+  height: 34px;
+  margin-right: 10px;
+  place-items: center;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--ivory);
+  color: var(--caramel);
+  vertical-align: 0.08em;
+}
+
+.section-icon svg {
+  width: 18px;
+  height: 18px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
 .section-aside {
   margin: 0 0 4px;
   color: var(--muted);
@@ -1093,6 +1116,17 @@ h2 {
 
   .footer-copy h2 {
     font-size: clamp(36px, 10vw, 47px);
+  }
+
+  .section-icon {
+    width: 30px;
+    height: 30px;
+    margin-right: 8px;
+  }
+
+  .section-icon svg {
+    width: 16px;
+    height: 16px;
   }
 
   .footer-email {
