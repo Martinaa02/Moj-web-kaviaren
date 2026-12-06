@@ -17,12 +17,18 @@
 }
 
 html {
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
   scroll-behavior: smooth;
   scroll-padding-top: 6rem;
 }
 
 body {
+  width: 100%;
+  max-width: 100%;
   margin: 0;
+  overflow-x: clip;
   background: var(--cream);
   color: var(--ink);
   font-family: var(--sans);
@@ -32,6 +38,11 @@ body {
 
 a {
   color: inherit;
+}
+
+img,
+svg {
+  max-width: 100%;
 }
 
 a:focus-visible,
@@ -400,7 +411,9 @@ h2 {
 .project-art {
   position: relative;
   display: grid;
-  height: 254px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  height: auto;
   overflow: hidden;
   place-items: center;
   border: 1px solid rgb(56 37 30 / 5%);
@@ -1109,6 +1122,71 @@ h2 {
   transition-delay: 180ms;
 }
 
+@media (min-width: 1024px) {
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 600px) and (max-width: 1023px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 27px 22px;
+  }
+
+  .project-card:nth-child(3) {
+    grid-column: 1 / -1;
+    width: calc(50% - 11px);
+    justify-self: center;
+  }
+
+  .cafe-preview,
+  .research-board {
+    width: 78%;
+  }
+
+  .cafe-preview {
+    padding: 18px 16px;
+  }
+
+  .cafe-preview-brand {
+    font-size: 16px;
+  }
+
+  .cafe-preview-nav {
+    font-size: 7px;
+  }
+
+  .cafe-preview-copy {
+    max-width: 145px;
+    margin-top: 18px;
+    font-size: 14px;
+  }
+
+  .cafe-preview-cup {
+    width: 46px;
+    height: 35px;
+  }
+
+  .logistics-study {
+    width: 88%;
+  }
+
+  .logistics-copy {
+    padding: 12px 9px;
+  }
+
+  .logistics-copy strong {
+    font-size: 11px;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 680px) {
+  .project-grid {
+    gap: 24px 18px;
+  }
+}
+
 @media (max-width: 900px) {
   .hero {
     min-height: auto;
@@ -1152,6 +1230,15 @@ h2 {
 }
 
 @media (max-width: 680px) {
+  main,
+  section,
+  footer,
+  .page-width,
+  .hero-inner {
+    width: 100%;
+    max-width: 100%;
+  }
+
   html {
     scroll-padding-top: 5rem;
   }
@@ -1230,6 +1317,9 @@ h2 {
   }
 
   .hero {
+    width: 100%;
+    max-width: 100%;
+    overflow: hidden;
     padding-block: 67px 57px;
   }
 
@@ -1278,12 +1368,23 @@ h2 {
   }
 
   .hero-art {
+    width: 100%;
+    max-width: 100%;
     min-height: 365px;
     margin-top: 9px;
+    overflow: hidden;
   }
 
   .hero-art::before {
     width: min(330px, 82%);
+  }
+
+  .art-orbit {
+    width: min(300px, 100%);
+  }
+
+  .orbit-two {
+    width: min(320px, 100%);
   }
 
   .botanical-illustration {
@@ -1313,8 +1414,67 @@ h2 {
     gap: 33px;
   }
 
+  .project-card:nth-child(3) {
+    grid-column: auto;
+    width: 100%;
+  }
+
   .project-art {
-    height: clamp(220px, 65vw, 300px);
+    height: auto;
+  }
+
+  .cafe-preview,
+  .research-board {
+    width: 78%;
+  }
+
+  .cafe-preview {
+    height: 78%;
+    padding: 16px 14px;
+  }
+
+  .cafe-preview-brand {
+    font-size: clamp(14px, 5vw, 18px);
+  }
+
+  .cafe-preview-copy {
+    max-width: 170px;
+    margin-top: 17px;
+    font-size: clamp(12px, 4vw, 15px);
+  }
+
+  .cafe-preview-cup {
+    right: 8%;
+    bottom: 12%;
+    width: 44px;
+    height: 33px;
+  }
+
+  .research-board {
+    padding: 16px;
+  }
+
+  .research-board strong {
+    font-size: 15px;
+  }
+
+  .research-tags {
+    gap: 4px;
+  }
+
+  .research-tags span {
+    font-size: 7px;
+  }
+
+  .research-notebook {
+    right: 12px;
+    bottom: 12px;
+    width: 32px;
+    height: 32px;
+  }
+
+  .logistics-study {
+    width: 88%;
   }
 
   .cafe-menu,
@@ -1403,6 +1563,12 @@ h2 {
     row-gap: 13px;
   }
 
+  .footer-brand,
+  .back-to-top,
+  .footer-message {
+    max-width: 100%;
+  }
+
   .footer-bottom > p:not(.footer-message) {
     width: 100%;
     text-align: center;
@@ -1418,6 +1584,18 @@ h2 {
     order: 1;
     width: 100%;
     text-align: center;
+  }
+}
+
+@media (min-width: 600px) and (max-width: 680px) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .project-card:nth-child(3) {
+    grid-column: 1 / -1;
+    width: calc(50% - 9px);
+    justify-self: center;
   }
 }
 
